@@ -79,6 +79,7 @@ export default function Login({ mode = 'employee', onLogin, onNavigate, notify }
               : 'Use your employee email and password to access your projects.'}
           </p>
 
+
           <form onSubmit={handleSubmit}>
             <div className="form-group">
               <label>Email</label>
